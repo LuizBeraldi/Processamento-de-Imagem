@@ -1,0 +1,697 @@
+{
+  "metricas": {
+    "dataset_tam": 25,
+    "deteccao": {
+      "sucessos_deteccao": 15,
+      "deteccao_taxa": 60.0,
+      "media_iou": 0.4633816870340943,
+      "limiar_iou": 0.5
+    },
+    "ocr": {
+      "matches_exatos": 6,
+      "acuracia_ocr": 40.0,
+      "media_acuracia_char": 77.14285714285714
+    },
+    "overall": {
+      "sucesso_geral": 6,
+      "sucesso_taxa": 24.0
+    }
+  },
+  "relatorio_detalhado": [
+    {
+      "imagem": "placa_antiga_2.jpg",
+      "deteccao": {
+        "caixa_detectada": null,
+        "caixa_gt": [
+          375,
+          329,
+          255,
+          88
+        ],
+        "iou": 0.0,
+        "sucesso": false
+      },
+      "ocr": {
+        "reconhecido": "",
+        "esperado": "LEQ4272",
+        "char_acuracia": 0.0,
+        "chars_corretos": 0,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "DESCONHECIDA"
+    },
+    {
+      "imagem": "p8.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          575,
+          650,
+          347,
+          78
+        ],
+        "caixa_gt": [
+          371,
+          401,
+          232,
+          73
+        ],
+        "iou": 0.0,
+        "sucesso": false
+      },
+      "ocr": {
+        "reconhecido": "BRA2E19",
+        "esperado": "BRA2E19",
+        "char_acuracia": 100.0,
+        "chars_corretos": 7,
+        "total_chars": 7,
+        "match_exato": true
+      },
+      "tipo_placa": "ANTIGA"
+    },
+    {
+      "imagem": "placa_mercosul_4.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          486,
+          642,
+          276,
+          62
+        ],
+        "caixa_gt": [
+          477,
+          614,
+          291,
+          93
+        ],
+        "iou": 0.6323024054982818,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "MLOZAD9",
+        "esperado": "RIO2A19",
+        "char_acuracia": 42.857142857142854,
+        "chars_corretos": 3,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "ANTIGA"
+    },
+    {
+      "imagem": "placa_mercosul_2.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          249,
+          179,
+          129,
+          43
+        ],
+        "caixa_gt": [
+          251,
+          178,
+          128,
+          42
+        ],
+        "iou": 0.9109517144856543,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "GAU5J58",
+        "esperado": "OZU5J50",
+        "char_acuracia": 57.14285714285714,
+        "chars_corretos": 4,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "MERCOSUL"
+    },
+    {
+      "imagem": "p7.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          105,
+          123,
+          417,
+          136
+        ],
+        "caixa_gt": [
+          105,
+          118,
+          419,
+          142
+        ],
+        "iou": 0.9531748966351811,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "7P3J324",
+        "esperado": "FPE2324",
+        "char_acuracia": 57.14285714285714,
+        "chars_corretos": 4,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "ANTIGA"
+    },
+    {
+      "imagem": "p10.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          422,
+          433,
+          200,
+          70
+        ],
+        "caixa_gt": [
+          345,
+          357,
+          179,
+          71
+        ],
+        "iou": 0.0,
+        "sucesso": false
+      },
+      "ocr": {
+        "reconhecido": "ECO4087",
+        "esperado": "ECO4087",
+        "char_acuracia": 100.0,
+        "chars_corretos": 7,
+        "total_chars": 7,
+        "match_exato": true
+      },
+      "tipo_placa": "ANTIGA"
+    },
+    {
+      "imagem": "p13.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          703,
+          802,
+          1920,
+          602
+        ],
+        "caixa_gt": [
+          212,
+          238,
+          581,
+          195
+        ],
+        "iou": 0.0,
+        "sucesso": false
+      },
+      "ocr": {
+        "reconhecido": "FSU3PA3",
+        "esperado": "LSU3J43",
+        "char_acuracia": 57.14285714285714,
+        "chars_corretos": 4,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "MERCOSUL"
+    },
+    {
+      "imagem": "p1.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          251,
+          334,
+          1534,
+          524
+        ],
+        "caixa_gt": [
+          112,
+          161,
+          822,
+          301
+        ],
+        "iou": 0.09070629810316098,
+        "sucesso": false
+      },
+      "ocr": {
+        "reconhecido": "3AA71W",
+        "esperado": "FJB4E12",
+        "char_acuracia": 0.0,
+        "chars_corretos": 0,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "MERCOSUL"
+    },
+    {
+      "imagem": "placa_mercosul_1.jpg",
+      "deteccao": {
+        "caixa_detectada": null,
+        "caixa_gt": [
+          265,
+          251,
+          214,
+          105
+        ],
+        "iou": 0.0,
+        "sucesso": false
+      },
+      "ocr": {
+        "reconhecido": "",
+        "esperado": "RCP2D77",
+        "char_acuracia": 0.0,
+        "chars_corretos": 0,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "DESCONHECIDA"
+    },
+    {
+      "imagem": "p5.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          192,
+          167,
+          273,
+          59
+        ],
+        "caixa_gt": [
+          183,
+          139,
+          289,
+          93
+        ],
+        "iou": 0.5992856345574283,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "BCV6189",
+        "esperado": "BCV6I89",
+        "char_acuracia": 85.71428571428571,
+        "chars_corretos": 6,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "ANTIGA"
+    },
+    {
+      "imagem": "p18.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          252,
+          355,
+          119,
+          26
+        ],
+        "caixa_gt": [
+          250,
+          342,
+          122,
+          44
+        ],
+        "iou": 0.5763785394932935,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "GCW9AGS",
+        "esperado": "GCW9A05",
+        "char_acuracia": 71.42857142857143,
+        "chars_corretos": 5,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "ANTIGA"
+    },
+    {
+      "imagem": "p6.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          108,
+          118,
+          474,
+          102
+        ],
+        "caixa_gt": [
+          94,
+          81,
+          499,
+          144
+        ],
+        "iou": 0.6728456913827655,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "GB4VDT5",
+        "esperado": "GBK7D05",
+        "char_acuracia": 57.14285714285714,
+        "chars_corretos": 4,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "MERCOSUL"
+    },
+    {
+      "imagem": "p3.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          189,
+          504,
+          177,
+          95
+        ],
+        "caixa_gt": [
+          188,
+          495,
+          180,
+          113
+        ],
+        "iou": 0.8266961651917404,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "HBS4025",
+        "esperado": "HBS4025",
+        "char_acuracia": 100.0,
+        "chars_corretos": 7,
+        "total_chars": 7,
+        "match_exato": true
+      },
+      "tipo_placa": "MERCOSUL"
+    },
+    {
+      "imagem": "p4.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          154,
+          210,
+          321,
+          105
+        ],
+        "caixa_gt": [
+          148,
+          208,
+          330,
+          109
+        ],
+        "iou": 0.9370308590492077,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "J336C3",
+        "esperado": "FEE6933",
+        "char_acuracia": 28.57142857142857,
+        "chars_corretos": 2,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "ANTIGA"
+    },
+    {
+      "imagem": "p12.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          45,
+          141,
+          511,
+          113
+        ],
+        "caixa_gt": [
+          36,
+          92,
+          533,
+          172
+        ],
+        "iou": 0.6298595052140146,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "QRM7E33",
+        "esperado": "QRM7E33",
+        "char_acuracia": 100.0,
+        "chars_corretos": 7,
+        "total_chars": 7,
+        "match_exato": true
+      },
+      "tipo_placa": "ANTIGA"
+    },
+    {
+      "imagem": "p9.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          157,
+          121,
+          327,
+          108
+        ],
+        "caixa_gt": [
+          158,
+          117,
+          327,
+          112
+        ],
+        "iou": 0.9585102907546553,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "FBO4335",
+        "esperado": "FBQ4335",
+        "char_acuracia": 85.71428571428571,
+        "chars_corretos": 6,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "ANTIGA"
+    },
+    {
+      "imagem": "placa_antiga_1.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          194,
+          44,
+          107,
+          10
+        ],
+        "caixa_gt": [
+          183,
+          145,
+          68,
+          36
+        ],
+        "iou": 0.0,
+        "sucesso": false
+      },
+      "ocr": {
+        "reconhecido": "",
+        "esperado": "KFS3978",
+        "char_acuracia": 0.0,
+        "chars_corretos": 0,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "MERCOSUL"
+    },
+    {
+      "imagem": "placa_mercosul_3.jpg",
+      "deteccao": {
+        "caixa_detectada": null,
+        "caixa_gt": [
+          249,
+          223,
+          105,
+          34
+        ],
+        "iou": 0.0,
+        "sucesso": false
+      },
+      "ocr": {
+        "reconhecido": "",
+        "esperado": "BEE4R22",
+        "char_acuracia": 0.0,
+        "chars_corretos": 0,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "DESCONHECIDA"
+    },
+    {
+      "imagem": "p14.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          216,
+          85,
+          266,
+          73
+        ],
+        "caixa_gt": [
+          217,
+          75,
+          262,
+          96
+        ],
+        "iou": 0.7516899858512812,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "LMA8376",
+        "esperado": "LMA8376",
+        "char_acuracia": 100.0,
+        "chars_corretos": 7,
+        "total_chars": 7,
+        "match_exato": true
+      },
+      "tipo_placa": "ANTIGA"
+    },
+    {
+      "imagem": "p2.jpg",
+      "deteccao": {
+        "caixa_detectada": null,
+        "caixa_gt": [
+          145,
+          288,
+          567,
+          192
+        ],
+        "iou": 0.0,
+        "sucesso": false
+      },
+      "ocr": {
+        "reconhecido": "",
+        "esperado": "AZW0J32",
+        "char_acuracia": 0.0,
+        "chars_corretos": 0,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "DESCONHECIDA"
+    },
+    {
+      "imagem": "p15.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          61,
+          157,
+          801,
+          283
+        ],
+        "caixa_gt": [
+          58,
+          124,
+          807,
+          334
+        ],
+        "iou": 0.841005720900207,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "ENW9720",
+        "esperado": "ENW9720",
+        "char_acuracia": 100.0,
+        "chars_corretos": 7,
+        "total_chars": 7,
+        "match_exato": true
+      },
+      "tipo_placa": "ANTIGA"
+    },
+    {
+      "imagem": "p16.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          47,
+          109,
+          195,
+          61
+        ],
+        "caixa_gt": [
+          36,
+          86,
+          208,
+          87
+        ],
+        "iou": 0.6573275862068966,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "FTRSIO5",
+        "esperado": "FTR5I05",
+        "char_acuracia": 71.42857142857143,
+        "chars_corretos": 5,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "MERCOSUL"
+    },
+    {
+      "imagem": "p17.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          266,
+          532,
+          133,
+          53
+        ],
+        "caixa_gt": [
+          265,
+          526,
+          137,
+          66
+        ],
+        "iou": 0.7795841627958416,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "KXT3284",
+        "esperado": "KXT3284",
+        "char_acuracia": 100.0,
+        "chars_corretos": 7,
+        "total_chars": 7,
+        "match_exato": true
+      },
+      "tipo_placa": "ANTIGA"
+    },
+    {
+      "imagem": "placa_mercosul_5.jpg",
+      "deteccao": {
+        "caixa_detectada": null,
+        "caixa_gt": [
+          203,
+          156,
+          73,
+          24
+        ],
+        "iou": 0.0,
+        "sucesso": false
+      },
+      "ocr": {
+        "reconhecido": "",
+        "esperado": "POX4G21",
+        "char_acuracia": 0.0,
+        "chars_corretos": 0,
+        "total_chars": 7,
+        "match_exato": false
+      },
+      "tipo_placa": "DESCONHECIDA"
+    },
+    {
+      "imagem": "p11.jpg",
+      "deteccao": {
+        "caixa_detectada": [
+          326,
+          179,
+          186,
+          72
+        ],
+        "caixa_gt": [
+          321,
+          169,
+          190,
+          91
+        ],
+        "iou": 0.7671927197327497,
+        "sucesso": true
+      },
+      "ocr": {
+        "reconhecido": "FMA9442",
+        "esperado": "FMA9442",
+        "char_acuracia": 100.0,
+        "chars_corretos": 7,
+        "total_chars": 7,
+        "match_exato": true
+      },
+      "tipo_placa": "ANTIGA"
+    }
+  ]
+}

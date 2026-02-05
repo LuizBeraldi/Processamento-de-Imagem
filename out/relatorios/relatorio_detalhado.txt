@@ -1,0 +1,224 @@
+================================================================================
+  RELATÓRIO DETALHADO - SISTEMA DE RECONHECIMENTO DE PLACAS
+================================================================================
+
+MÉTRICAS GERAIS
+--------------------------------------------------------------------------------
+Dataset: 25 imagens
+
+DETECÇÃO:
+  Taxa de Detecção: 60.0%
+  IoU Médio: 0.463
+  Threshold IoU: 0.5
+
+OCR:
+  Acurácia (placas completas): 40.0%
+  Acurácia por caractere: 77.1%
+
+GERAL:
+  Taxa de Sucesso: 24.0%
+================================================================================
+
+RESULTADOS INDIVIDUAIS
+--------------------------------------------------------------------------------
+
+Imagem: placa_antiga_2.jpg
+  Esperado: LEQ4272
+  Reconhecido: 
+  IoU: 0.000
+  Acurácia caracteres: 0.0%
+  Match exato: NAO
+  Tipo: DESCONHECIDA
+
+Imagem: p8.jpg
+  Esperado: BRA2E19
+  Reconhecido: BRA2E19
+  IoU: 0.000
+  Acurácia caracteres: 100.0%
+  Match exato: SIM
+  Tipo: ANTIGA
+
+Imagem: placa_mercosul_4.jpg
+  Esperado: RIO2A19
+  Reconhecido: MLOZAD9
+  IoU: 0.632
+  Acurácia caracteres: 42.9%
+  Match exato: NAO
+  Tipo: ANTIGA
+
+Imagem: placa_mercosul_2.jpg
+  Esperado: OZU5J50
+  Reconhecido: GAU5J58
+  IoU: 0.911
+  Acurácia caracteres: 57.1%
+  Match exato: NAO
+  Tipo: MERCOSUL
+
+Imagem: p7.jpg
+  Esperado: FPE2324
+  Reconhecido: 7P3J324
+  IoU: 0.953
+  Acurácia caracteres: 57.1%
+  Match exato: NAO
+  Tipo: ANTIGA
+
+Imagem: p10.jpg
+  Esperado: ECO4087
+  Reconhecido: ECO4087
+  IoU: 0.000
+  Acurácia caracteres: 100.0%
+  Match exato: SIM
+  Tipo: ANTIGA
+
+Imagem: p13.jpg
+  Esperado: LSU3J43
+  Reconhecido: FSU3PA3
+  IoU: 0.000
+  Acurácia caracteres: 57.1%
+  Match exato: NAO
+  Tipo: MERCOSUL
+
+Imagem: p1.jpg
+  Esperado: FJB4E12
+  Reconhecido: 3AA71W
+  IoU: 0.091
+  Acurácia caracteres: 0.0%
+  Match exato: NAO
+  Tipo: MERCOSUL
+
+Imagem: placa_mercosul_1.jpg
+  Esperado: RCP2D77
+  Reconhecido: 
+  IoU: 0.000
+  Acurácia caracteres: 0.0%
+  Match exato: NAO
+  Tipo: DESCONHECIDA
+
+Imagem: p5.jpg
+  Esperado: BCV6I89
+  Reconhecido: BCV6189
+  IoU: 0.599
+  Acurácia caracteres: 85.7%
+  Match exato: NAO
+  Tipo: ANTIGA
+
+Imagem: p18.jpg
+  Esperado: GCW9A05
+  Reconhecido: GCW9AGS
+  IoU: 0.576
+  Acurácia caracteres: 71.4%
+  Match exato: NAO
+  Tipo: ANTIGA
+
+Imagem: p6.jpg
+  Esperado: GBK7D05
+  Reconhecido: GB4VDT5
+  IoU: 0.673
+  Acurácia caracteres: 57.1%
+  Match exato: NAO
+  Tipo: MERCOSUL
+
+Imagem: p3.jpg
+  Esperado: HBS4025
+  Reconhecido: HBS4025
+  IoU: 0.827
+  Acurácia caracteres: 100.0%
+  Match exato: SIM
+  Tipo: MERCOSUL
+
+Imagem: p4.jpg
+  Esperado: FEE6933
+  Reconhecido: J336C3
+  IoU: 0.937
+  Acurácia caracteres: 28.6%
+  Match exato: NAO
+  Tipo: ANTIGA
+
+Imagem: p12.jpg
+  Esperado: QRM7E33
+  Reconhecido: QRM7E33
+  IoU: 0.630
+  Acurácia caracteres: 100.0%
+  Match exato: SIM
+  Tipo: ANTIGA
+
+Imagem: p9.jpg
+  Esperado: FBQ4335
+  Reconhecido: FBO4335
+  IoU: 0.959
+  Acurácia caracteres: 85.7%
+  Match exato: NAO
+  Tipo: ANTIGA
+
+Imagem: placa_antiga_1.jpg
+  Esperado: KFS3978
+  Reconhecido: 
+  IoU: 0.000
+  Acurácia caracteres: 0.0%
+  Match exato: NAO
+  Tipo: MERCOSUL
+
+Imagem: placa_mercosul_3.jpg
+  Esperado: BEE4R22
+  Reconhecido: 
+  IoU: 0.000
+  Acurácia caracteres: 0.0%
+  Match exato: NAO
+  Tipo: DESCONHECIDA
+
+Imagem: p14.jpg
+  Esperado: LMA8376
+  Reconhecido: LMA8376
+  IoU: 0.752
+  Acurácia caracteres: 100.0%
+  Match exato: SIM
+  Tipo: ANTIGA
+
+Imagem: p2.jpg
+  Esperado: AZW0J32
+  Reconhecido: 
+  IoU: 0.000
+  Acurácia caracteres: 0.0%
+  Match exato: NAO
+  Tipo: DESCONHECIDA
+
+Imagem: p15.jpg
+  Esperado: ENW9720
+  Reconhecido: ENW9720
+  IoU: 0.841
+  Acurácia caracteres: 100.0%
+  Match exato: SIM
+  Tipo: ANTIGA
+
+Imagem: p16.jpg
+  Esperado: FTR5I05
+  Reconhecido: FTRSIO5
+  IoU: 0.657
+  Acurácia caracteres: 71.4%
+  Match exato: NAO
+  Tipo: MERCOSUL
+
+Imagem: p17.jpg
+  Esperado: KXT3284
+  Reconhecido: KXT3284
+  IoU: 0.780
+  Acurácia caracteres: 100.0%
+  Match exato: SIM
+  Tipo: ANTIGA
+
+Imagem: placa_mercosul_5.jpg
+  Esperado: POX4G21
+  Reconhecido: 
+  IoU: 0.000
+  Acurácia caracteres: 0.0%
+  Match exato: NAO
+  Tipo: DESCONHECIDA
+
+Imagem: p11.jpg
+  Esperado: FMA9442
+  Reconhecido: FMA9442
+  IoU: 0.767
+  Acurácia caracteres: 100.0%
+  Match exato: SIM
+  Tipo: ANTIGA
+

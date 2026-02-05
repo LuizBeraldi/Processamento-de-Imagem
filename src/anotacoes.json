@@ -1,0 +1,301 @@
+{
+  "anotacoes": [
+    {
+      "nome_arq": "p18.jpg",
+      "texto_placa": "GCW9A05",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 250,
+        "y": 342,
+        "w": 122,
+        "h": 44
+      }
+    },
+    {
+      "nome_arq": "p8.jpg",
+      "texto_placa": "BRA2E19",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 371,
+        "y": 401,
+        "w": 232,
+        "h": 73
+      }
+    },
+    {
+      "nome_arq": "p7.jpg",
+      "texto_placa": "FPE2324",
+      "tipo_placa": "ANTIGA",
+      "bounding_box": {
+        "x": 105,
+        "y": 118,
+        "w": 419,
+        "h": 142
+      }
+    },
+    {
+      "nome_arq": "p10.jpg",
+      "texto_placa": "ECO4087",
+      "tipo_placa": "ANTIGA",
+      "bounding_box": {
+        "x": 345,
+        "y": 357,
+        "w": 179,
+        "h": 71
+      }
+    },
+    {
+      "nome_arq": "p4.jpg",
+      "texto_placa": "FEE6933",
+      "tipo_placa": "ANTIGA",
+      "bounding_box": {
+        "x": 148,
+        "y": 208,
+        "w": 330,
+        "h": 109
+      }
+    },
+    {
+      "nome_arq": "p1.jpg",
+      "texto_placa": "FJB4E12",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 112,
+        "y": 161,
+        "w": 822,
+        "h": 301
+      }
+    },
+    {
+      "nome_arq": "p5.jpg",
+      "texto_placa": "BCV6I89",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 183,
+        "y": 139,
+        "w": 289,
+        "h": 93
+      }
+    },
+    {
+      "nome_arq": "p6.jpg",
+      "texto_placa": "GBK7D05",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 94,
+        "y": 81,
+        "w": 499,
+        "h": 144
+      }
+    },
+    {
+      "nome_arq": "p3.jpg",
+      "texto_placa": "HBS4025",
+      "tipo_placa": "ANTIGA",
+      "bounding_box": {
+        "x": 188,
+        "y": 495,
+        "w": 180,
+        "h": 113
+      }
+    },
+    {
+      "nome_arq": "p12.jpg",
+      "texto_placa": "QRM7E33",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 36,
+        "y": 92,
+        "w": 533,
+        "h": 172
+      }
+    },
+    {
+      "nome_arq": "p9.jpg",
+      "texto_placa": "FBQ4335",
+      "tipo_placa": "ANTIGA",
+      "bounding_box": {
+        "x": 158,
+        "y": 117,
+        "w": 327,
+        "h": 112
+      }
+    },
+    {
+      "nome_arq": "p13.jpg",
+      "texto_placa": "LSU3J43",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 212,
+        "y": 238,
+        "w": 581,
+        "h": 195
+      }
+    },
+    {
+      "nome_arq": "p14.jpg",
+      "texto_placa": "LMA8376",
+      "tipo_placa": "ANTIGA",
+      "bounding_box": {
+        "x": 217,
+        "y": 75,
+        "w": 262,
+        "h": 96
+      }
+    },
+    {
+      "nome_arq": "p2.jpg",
+      "texto_placa": "AZW0J32",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 145,
+        "y": 288,
+        "w": 567,
+        "h": 192
+      }
+    },
+    {
+      "nome_arq": "p15.jpg",
+      "texto_placa": "ENW9720",
+      "tipo_placa": "ANTIGA",
+      "bounding_box": {
+        "x": 58,
+        "y": 124,
+        "w": 807,
+        "h": 334
+      }
+    },
+    {
+      "nome_arq": "p16.jpg",
+      "texto_placa": "FTR5I05",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 36,
+        "y": 86,
+        "w": 208,
+        "h": 87
+      }
+    },
+    {
+      "nome_arq": "p17.jpg",
+      "texto_placa": "KXT3284",
+      "tipo_placa": "ANTIGA",
+      "bounding_box": {
+        "x": 265,
+        "y": 526,
+        "w": 137,
+        "h": 66
+      }
+    },
+    {
+      "nome_arq": "p11.jpg",
+      "texto_placa": "FMA9442",
+      "tipo_placa": "ANTIGA",
+      "bounding_box": {
+        "x": 321,
+        "y": 169,
+        "w": 190,
+        "h": 91
+      }
+    },
+    {
+      "nome_arq": "placa_mercosul_5.jpg",
+      "texto_placa": "POX4G21",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 203,
+        "y": 156,
+        "w": 73,
+        "h": 24
+      }
+    },
+    {
+      "nome_arq": "placa_mercosul_4.jpg",
+      "texto_placa": "RIO2A19",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 477,
+        "y": 614,
+        "w": 291,
+        "h": 93
+      }
+    },
+    {
+      "nome_arq": "placa_mercosul_3.jpg",
+      "texto_placa": "BEE4R22",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 249,
+        "y": 223,
+        "w": 105,
+        "h": 34
+      }
+    },
+    {
+      "nome_arq": "placa_mercosul_2.jpg",
+      "texto_placa": "OZU5J50",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 251,
+        "y": 178,
+        "w": 128,
+        "h": 42
+      }
+    },
+    {
+      "nome_arq": "placa_mercosul_1.jpg",
+      "texto_placa": "RCP2D77",
+      "tipo_placa": "MERCOSUL",
+      "bounding_box": {
+        "x": 265,
+        "y": 251,
+        "w": 214,
+        "h": 105
+      }
+    },
+    {
+      "nome_arq": "placa_antiga1.jpg",
+      "texto_placa": "KFS3978",
+      "tipo_placa": "ANTIGA",
+      "bounding_box": {
+        "x": 183,
+        "y": 148,
+        "w": 67,
+        "h": 32
+      }
+    },
+    {
+      "nome_arq": "placa_antiga2.jpg",
+      "texto_placa": "LEQ4272",
+      "tipo_placa": "ANTIGA",
+      "bounding_box": {
+        "x": 404,
+        "y": 358,
+        "w": 283,
+        "h": 93
+      }
+    },
+    {
+      "nome_arq": "placa_antiga_2.jpg",
+      "texto_placa": "LEQ4272",
+      "tipo_placa": "ANTIGA",
+      "bounding_box": {
+        "x": 375,
+        "y": 329,
+        "w": 255,
+        "h": 88
+      }
+    },
+    {
+      "nome_arq": "placa_antiga_1.jpg",
+      "texto_placa": "KFS3978",
+      "tipo_placa": "ANTIGA",
+      "bounding_box": {
+        "x": 183,
+        "y": 145,
+        "w": 68,
+        "h": 36
+      }
+    }
+  ]
+}
